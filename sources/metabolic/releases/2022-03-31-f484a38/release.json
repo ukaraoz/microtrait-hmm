@@ -1,6 +1,6 @@
 {
   "release": "2022-03-31-f484a38",
-  "imported_at": "2026-12-09T19:52:41+00:00",
+  "imported_at": "2026-12-09T21:21:30+00:00",
   "source": {
     "repo": "AnantharamanLab/METABOLIC",
     "commit": "f484a3890058bef44807b68ead9565015b4101c8",
@@ -45,9 +45,18 @@
     "table threshold = file TC": 17,
     "table threshold only (no TC in file)": 71
   },
+  "motif_checks": {
+    "source": [
+      "METABOLIC_template_and_database/motif.txt",
+      "METABOLIC_template_and_database/motif.pair.txt"
+    ],
+    "n_motif": 8,
+    "n_pair": 12,
+    "note": ".check models are not imported; pair checks need them from the METABOLIC archive"
+  },
   "naming": "metabolic:<file stem>; TIGRFAM/Pfam come from sources/tigrfam and sources/pfam",
   "output": {
     "path": "data/2022-03-31-f484a38/metabolic.hmm.gz",
-    "sha256": "38450b37a7115cda921a1d1301b09ddf0efd873533d307fd1cab23cba8591fde"
+    "sha256": "97451213f3ddd42ebc545391948452758d00922d46c09be67c611567b4d11601"
   }
 }

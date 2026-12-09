@@ -24,6 +24,13 @@ METABOLIC ships a mix of models. This workflow sorts them by origin:
                    The original GA/TC/NC, the table values, the new TC and where it came
                    from are in cutoffs.tsv; GA and NC lines are left unchanged.
 
+Motif checks: METABOLIC-G.pl validates some hits after they pass the threshold, keyed by the
+hmm file stem. motif.txt gives a sequence regex (X = any amino acid) the hit must contain
+(dsrC, dsrA, dsrB, soxB, soxC, rubisco forms I/III, ...); motif.pair.txt pairs genes whose hits
+are rescored with <gene>.check.hmm vs <partner>.check.hmm and kept only if the gene's check
+score is >= the partner's and nonzero (dsrE/tusD, amoA/pmoA, ...). TC alone does not reproduce
+these; both files are written to motifs.tsv with the model each check applies to here.
+
 Versions: the HMM archive is pinned to the METABOLIC commit that last changed it (or --commit);
 METABOLIC_template_and_database.tgz (hmm_table_template.txt) is read at the same commit.
 
@@ -36,6 +43,7 @@ Output
   releases/<release>/{tigr,pfam}_accessions.txt     accessions imported from the original sources
   releases/<release>/originals_comparison.tsv       METABOLIC copy vs original, per TIGR/Pfam model
   releases/<release>/cutoffs.tsv                    cutoffs of METABOLIC's own models
+  releases/<release>/motifs.tsv                     motif.txt / motif.pair.txt checks and their models
   releases/<release>/release.json, versions.tsv     provenance
 
 Requires Python 3 (standard library), curl and HMMER (hmmconvert, hmmpress).
@@ -46,6 +54,9 @@ REPO = "AnantharamanLab/METABOLIC"
 HMM_TGZ = "METABOLIC_hmm_db.tgz"
 TEMPLATE_TGZ = "METABOLIC_template_and_database.tgz"
 HMM_TABLE = "METABOLIC_template_and_database/hmm_table_template.txt"
+MOTIF = "METABOLIC_template_and_database/motif.txt"
+MOTIF_PAIR = "METABOLIC_template_and_database/motif.pair.txt"
+ANY_AA = "[ARNDCQEGHILKMFPSTWYV]"   # what METABOLIC-G.pl substitutes for X
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCES = os.path.dirname(HERE)
 VERSIONS_COLS = ["release", "imported_at", "commit", "commit_date", "url", "size", "sha256", "template_sha256",
@@ -182,6 +193,10 @@ def main():
         with open(p, "wb") as f:
             f.write(t.extractfile(HMM_TABLE).read())
         table = read_hmm_table(p)
+        def kv(member):
+            return [tuple(x.strip() for x in l.split(":", 1)) for l in t.extractfile(member).read().decode().splitlines()
+                    if l.strip() and ":" in l]
+        motifs, motif_pairs = kv(MOTIF), kv(MOTIF_PAIR)
     hmmconvert_version = run(["hmmconvert", "-h"]).decode().splitlines()[1].lstrip("# ").strip()
 
     # 1. convert every model and classify it
@@ -346,6 +361,32 @@ def main():
         w.writeheader()
         w.writerows(cut_rows)
 
+    # 5. motif checks (motif.txt, motif.pair.txt), with the model each applies to in this collection
+    by_stem = {x["stem"]: x for x in models}
+    def target(stem):
+        x = by_stem.get(stem)
+        if x is None:
+            return "", "", "no model in package"
+        return x["file"], x["kind"], {"metabolic": f"metabolic:{stem}", "tigr": f"TIGR:{x['id']}", "pfam": f"PFAM:{x['id']}",
+                                      "ko": f"kofam:{x['id']}", "check": "not imported (.check model)"}[x["kind"]]
+    motif_rows = []
+    for gene, m in motifs:
+        f, k, imp = target(gene)
+        motif_rows.append(dict(gene=gene, check="motif", motif=m, regex=m.replace("X", ANY_AA), partner="",
+                               check_model="", partner_check_model="", metabolic_file=f, origin=k, applies_to=imp,
+                               rule="hit sequence must match regex"))
+    for gene, partner in motif_pairs:
+        f, k, imp = target(gene)
+        cm, pm = by_stem.get(gene + ".check"), by_stem.get(partner + ".check")
+        motif_rows.append(dict(gene=gene, check="pair", motif="", regex="", partner=partner,
+                               check_model=cm["file"] if cm else "missing", partner_check_model=pm["file"] if pm else "missing",
+                               metabolic_file=f, origin=k, applies_to=imp,
+                               rule=f"score(hit vs {gene}.check) >= score(hit vs {partner}.check) and > 0"))
+    with open(os.path.join(rel_dir, "motifs.tsv"), "w", newline="") as f:
+        w = csv.DictWriter(f, list(motif_rows[0]), delimiter="\t", lineterminator="\n")
+        w.writeheader()
+        w.writerows(motif_rows)
+
     out_db = os.path.join(cache, "metabolic.hmm.gz")
     text = "".join(t for _, t in own)
     with gzip.open(out_db + ".part", "wt") as f:
@@ -375,16 +416,22 @@ def main():
                 kos_in_package=sorted({r["ko"] for r in ko_rows}),
                 originals_comparison=dict(collections.Counter(r["result"] for r in cmp_rows)),
                 cutoffs_summary=dict(collections.Counter(r["status"] for r in cut_rows)),
+                motif_checks=dict(source=[MOTIF, MOTIF_PAIR], n_motif=len(motifs), n_pair=len(motif_pairs),
+                                  note=".check models are not imported; pair checks need them from the METABOLIC archive"),
                 naming="metabolic:<file stem>; TIGRFAM/Pfam come from sources/tigrfam and sources/pfam",
                 output=dict(path=os.path.relpath(out_db, HERE), sha256=out_sha))
     with open(os.path.join(rel_dir, "release.json"), "w") as f:
         json.dump(info, f, indent=2)
         f.write("\n")
-    new_file = not os.path.exists(versions_path)
-    with open(versions_path, "a", newline="") as f:
+    kept = []
+    if os.path.exists(versions_path):   # --force replaces the row of the same release
+        with open(versions_path) as f:
+            kept = [r for r in csv.reader(f, delimiter="\t")][1:]
+        kept = [r for r in kept if r and r[0] != release]
+    with open(versions_path, "w", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        if new_file:
-            w.writerow(VERSIONS_COLS)
+        w.writerow(VERSIONS_COLS)
+        w.writerows(kept)
         w.writerow([release, info["imported_at"], sha, cdate, url, os.path.getsize(tgz), info["source"]["hmm_db"]["sha256"],
                     info["source"]["template"]["sha256"], len(models), n["metabolic"], n["tigr"], n["pfam"], n["ko"],
                     n["check"], hmmconvert_version, out_sha])
@@ -393,6 +440,7 @@ def main():
     log(f"KOs in package: {', '.join(info['kos_in_package'])}")
     log(f"originals: {info['originals_comparison']}")
     log(f"METABOLIC model cutoffs: {info['cutoffs_summary']}")
+    log(f"motif checks: {len(motifs)} regex, {len(motif_pairs)} pair (motifs.tsv)")
 
 
 if __name__ == "__main__":
