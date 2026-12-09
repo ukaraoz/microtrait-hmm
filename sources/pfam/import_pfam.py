@@ -81,7 +81,8 @@ def main():
         wanted, selection = sorted(w), f"METABOLIC import ({man})"
 
     versions_path = os.path.join(HERE, "versions.tsv")
-    if os.path.exists(versions_path) and not a.force:
+    # skip only if recorded AND the output is here (data/ is not in git, e.g. on a fresh clone)
+    if os.path.exists(versions_path) and os.path.exists(os.path.join(a.data_dir, release, "pfam.hmm.gz")) and not a.force:
         with open(versions_path) as f:
             if any(r["release"] == release and r["selection"] == selection for r in csv.DictReader(f, delimiter="\t")):
                 log(f"Pfam {release} already imported for this selection (use --force to redo)")
@@ -164,12 +165,16 @@ def main():
     with open(os.path.join(rel_dir, "release.json"), "w") as f:
         json.dump(info, f, indent=2)
         f.write("\n")
-    new_file = not os.path.exists(versions_path)
-    with open(versions_path, "a", newline="") as f:
+    kept = []
+    if os.path.exists(versions_path):   # a rerun replaces the row of the same release and selection
+        with open(versions_path) as f:
+            kept = [r for r in csv.reader(f, delimiter="\t")][1:]
+        kept = [r for r in kept if r and not (r[0] == release and r[4] == selection)]
+    with open(versions_path, "w", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        if new_file:
-            w.writerow(["release", "release_date", "imported_at", "source", "selection", "n_models",
+        w.writerow(["release", "release_date", "imported_at", "source", "selection", "n_models",
                         "hmmconvert_version", "output_sha256"])
+        w.writerows(kept)
         w.writerow([release, release_date, info["imported_at"], API, selection, len(rows), hmmconvert_version, out_sha])
     log(f"Pfam {release}: {len(rows)} models imported ({selection}); wrote {db}")
 
