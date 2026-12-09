@@ -1,0 +1,17 @@
+ko	metabolic_file	kind	original_name	kofam_model
+K07235	METABOLIC_hmm_db/dsrE.check.hmm	.check model built from KO sequences	K07235.DsrE.wlink.txt.mafft	kofam:K07235
+K07235	METABOLIC_hmm_db/tusD.check.hmm	.check model built from KO sequences	K07235.TusD.wlink.txt.mafft	kofam:K07235
+K07236	METABOLIC_hmm_db/dsrF.check.hmm	.check model built from KO sequences	K07236.DsrF.wlink.txt.mafft	kofam:K07236
+K07236	METABOLIC_hmm_db/tusC.check.hmm	.check model built from KO sequences	K07236.TusC.wlink.txt.mafft	kofam:K07236
+K07237	METABOLIC_hmm_db/dsrH.check.hmm	.check model built from KO sequences	K07237.DsrH.wlink.txt.mafft	kofam:K07237
+K07237	METABOLIC_hmm_db/tusB.check.hmm	.check model built from KO sequences	K07237.TusB.wlink.txt.mafft	kofam:K07237
+K10944	METABOLIC_hmm_db/amoA.hmm	KO model (older KOfam profile)	K10944	kofam:K10944
+K10944	METABOLIC_hmm_db/pmoA.hmm	KO model (older KOfam profile)	K10944	kofam:K10944
+K10945	METABOLIC_hmm_db/amoB.check.hmm	.check model built from KO sequences	K10945.amoB.wlink.txt.mafft	kofam:K10945
+K10945	METABOLIC_hmm_db/amoB.hmm	KO model (older KOfam profile)	K10945	kofam:K10945
+K10945	METABOLIC_hmm_db/pmoB.check.hmm	.check model built from KO sequences	K10945.pmoB.wlink.txt.mafft	kofam:K10945
+K10945	METABOLIC_hmm_db/pmoB.hmm	KO model (older KOfam profile)	K10945	kofam:K10945
+K10946	METABOLIC_hmm_db/amoC.check.hmm	.check model built from KO sequences	K10946.amoC.wlink.txt.mafft	kofam:K10946
+K10946	METABOLIC_hmm_db/amoC.hmm	KO model (older KOfam profile)	K10946	kofam:K10946
+K10946	METABOLIC_hmm_db/pmoC.check.hmm	.check model built from KO sequences	K10946.pmoC.wlink.txt.mafft	kofam:K10946
+K10946	METABOLIC_hmm_db/pmoC.hmm	KO model (older KOfam profile)	K10946	kofam:K10946

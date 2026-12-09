@@ -1,0 +1,20 @@
+{
+  "release": "15.0",
+  "imported_at": "2026-12-09T19:45:31+00:00",
+  "source": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/hmm/TIGRFAMs/release_15.0/TIGRFAMs_15.0_HMM.LIB.gz",
+    "last_modified": "Tue, 19 Jun 2018 19:43:08 GMT",
+    "etag": "",
+    "size": 111129668,
+    "sha256": "084d97a4460368244d3afe1cb038a5d7bc5deed558a712409db8b2abd66365d2",
+    "models_in_release": 4488
+  },
+  "selection": "file:../metabolic/releases/2022-03-31-f484a38/tigr_accessions.txt",
+  "n_models": 72,
+  "hmmconvert": "HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "naming": "NAME/ACC TIGR:<accession>",
+  "output": {
+    "path": "data/15.0/tigrfam.hmm.gz",
+    "sha256": "3cd65b793039382f007737b54ebdedb8fa08d657f191186bbf03edd642373ddf"
+  }
+}

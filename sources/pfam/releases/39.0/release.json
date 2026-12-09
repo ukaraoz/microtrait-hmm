@@ -1,0 +1,17 @@
+{
+  "release": "39.0",
+  "release_date": "2026-10-01T00:00:00Z",
+  "imported_at": "2026-12-09T19:45:32+00:00",
+  "source": {
+    "api": "https://www.ebi.ac.uk/interpro/api",
+    "interpro_version": "111.0"
+  },
+  "selection": "file:../metabolic/releases/2022-03-31-f484a38/pfam_accessions.txt",
+  "n_models": 13,
+  "hmmconvert": "HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "naming": "NAME PFAM:<PFnnnnn>, ACC PFAM:<PFnnnnn.version>",
+  "output": {
+    "path": "data/39.0/pfam.hmm.gz",
+    "sha256": "97435d169db7cdc910e0a356e9fcca5217eede1e68dbe610926ca0f3f2bbb5ce"
+  }
+}

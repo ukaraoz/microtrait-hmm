@@ -1,0 +1,93 @@
+name	metabolic_file	description	GA	TC	NC	table_threshold	table_entries	status	TC_imported	TC_source	TC_changed
+metabolic:rubisco_form_III	METABOLIC_hmm_db/rubisco_form_III.hmm				450.00 450.00			not in table, threshold in file NC	450.00 450.00	file NC	added
+metabolic:rubisco_form_II_III	METABOLIC_hmm_db/rubisco_form_II_III.hmm				500.00 500.00			not in table, threshold in file NC	500.00 500.00	file NC	added
+metabolic:rubisco_form_IV	METABOLIC_hmm_db/rubisco_form_IV.hmm				500.00 500.00			not in table, threshold in file NC	500.00 500.00	file NC	added
+metabolic:sulfur_dioxygenase_sdo	METABOLIC_hmm_db/sulfur_dioxygenase_sdo.hmm				120.00 120.00	300|full;120|full	119:sdo;257:sdo	table has conflicting thresholds	120.00 120.00	file NC + table (lowest of 120, 300)	added
+metabolic:dsrA	METABOLIC_hmm_db/dsrA.hmm	dsrA: sulfite reductase, dissimilatory-type alpha subunit		200.00 200.00		200.00|full;200.00|full	117:dsrA;239:dsrA	table threshold = file TC	200.00 200.00	table	
+metabolic:dsrB	METABOLIC_hmm_db/dsrB.hmm	dsrA: sulfite reductase, dissimilatory-type alpha subunit		204.00 204.00		204.00|full;204.00|full	118:dsrB;240:dsrB	table threshold = file TC	204.00 204.00	table	
+metabolic:dsrC	METABOLIC_hmm_db/dsrC.hmm			52.85 52.85	52.85 52.85	52.85|full	241:dsrC	table threshold = file TC	52.85 52.85	file NC + table	
+metabolic:dsrD	METABOLIC_hmm_db/dsrD.hmm			32.80 32.80		32.80|full;32.80|full	116:dsrD;242:dsrD	table threshold = file TC	32.80 32.80	table	
+metabolic:dsrE	METABOLIC_hmm_db/dsrE.hmm			160.00 160.00		160.00|full	243:dsrE	table threshold = file TC	160.00 160.00	table	
+metabolic:dsrF	METABOLIC_hmm_db/dsrF.hmm			155.00 155.00		155.00|full	244:dsrF	table threshold = file TC	155.00 155.00	table	
+metabolic:dsrH	METABOLIC_hmm_db/dsrH.hmm			97.00 97.00		97.00|full	245:dsrH	table threshold = file TC	97.00 97.00	table	
+metabolic:dsrJ	METABOLIC_hmm_db/dsrJ.hmm			95.00 95.00		95.00|full	246:dsrJ	table threshold = file TC	95.00 95.00	table	
+metabolic:dsrK	METABOLIC_hmm_db/dsrK.hmm			460.00 460.00		460.00|full	247:dsrK	table threshold = file TC	460.00 460.00	table	
+metabolic:dsrM	METABOLIC_hmm_db/dsrM.hmm			172.00 172.00		172.0|full	248:dsrM	table threshold = file TC	172.00 172.00	table	
+metabolic:dsrO	METABOLIC_hmm_db/dsrO.hmm			250.00 250.00		250.00|full	249:dsrO	table threshold = file TC	250.00 250.00	table	
+metabolic:dsrP	METABOLIC_hmm_db/dsrP.hmm			412.80 412.80		412.80|full	250:dsrP	table threshold = file TC	412.80 412.80	table	
+metabolic:dsrR	METABOLIC_hmm_db/dsrR.hmm			80.00 80.00		80.00|full	251:dsrR	table threshold = file TC	80.00 80.00	table	
+metabolic:dsrS	METABOLIC_hmm_db/dsrS.hmm			115.70 115.70		115.70|full	252:dsrS	table threshold = file TC	115.70 115.70	table	
+metabolic:dsrT	METABOLIC_hmm_db/dsrT.hmm			90.00 90.00		90.00|full	253:dsrT	table threshold = file TC	90.00 90.00	table	
+metabolic:soxC	METABOLIC_hmm_db/soxC.hmm	sulfite_DH_soxC: sulfite dehydrogenase		320.00 320.00	250.00 250.00	320.00|full;320.00|full	126:soxC;264:soxC	table threshold = file TC	250.00 250.00	file NC (lowest of 250, 320)	changed from 320.00 320.00
+metabolic:soxD	METABOLIC_hmm_db/soxD.hmm			90.00 90.00	90.00 90.00	90.00|full	265:soxD	table threshold = file TC	90.00 90.00	file NC + table	
+metabolic:Cyc1	METABOLIC_hmm_db/Cyc1.hmm					98|full	197:Cyc1	table threshold only (no TC in file)	98.00 98.00	table	added
+metabolic:Cyc2_repCluster1	METABOLIC_hmm_db/Cyc2_repCluster1.hmm					31.5|full	198:Cyc2_repCluster1	table threshold only (no TC in file)	31.50 31.50	table	added
+metabolic:Cyc2_repCluster2	METABOLIC_hmm_db/Cyc2_repCluster2.hmm					27.8|full	199:Cyc2_repCluster2	table threshold only (no TC in file)	27.80 27.80	table	added
+metabolic:Cyc2_repCluster3	METABOLIC_hmm_db/Cyc2_repCluster3.hmm					27.3|full	200:Cyc2_repCluster3	table threshold only (no TC in file)	27.30 27.30	table	added
+metabolic:CymA	METABOLIC_hmm_db/CymA.hmm					237|full	212:CymA	table threshold only (no TC in file)	237.00 237.00	table	added
+metabolic:DFE_0448	METABOLIC_hmm_db/DFE_0448.hmm					27.5|full	224:DFE_0448	table threshold only (no TC in file)	27.50 27.50	table	added
+metabolic:DFE_0449	METABOLIC_hmm_db/DFE_0449.hmm					30|full	225:DFE_0449	table threshold only (no TC in file)	30.00 30.00	table	added
+metabolic:DFE_0450	METABOLIC_hmm_db/DFE_0450.hmm					30|full	226:DFE_0450	table threshold only (no TC in file)	30.00 30.00	table	added
+metabolic:DFE_0451	METABOLIC_hmm_db/DFE_0451.hmm					64|full	227:DFE_0451	table threshold only (no TC in file)	64.00 64.00	table	added
+metabolic:DFE_0461	METABOLIC_hmm_db/DFE_0461.hmm					40|full	228:DFE_0461	table threshold only (no TC in file)	40.00 40.00	table	added
+metabolic:DFE_0462	METABOLIC_hmm_db/DFE_0462.hmm					40|full	229:DFE_0462	table threshold only (no TC in file)	40.00 40.00	table	added
+metabolic:DFE_0463	METABOLIC_hmm_db/DFE_0463.hmm					100|full	230:DFE_0463	table threshold only (no TC in file)	100.00 100.00	table	added
+metabolic:DFE_0464	METABOLIC_hmm_db/DFE_0464.hmm					25|full	231:DFE_0464	table threshold only (no TC in file)	25.00 25.00	table	added
+metabolic:DFE_0465	METABOLIC_hmm_db/DFE_0465.hmm					20|full	232:DFE_0465	table threshold only (no TC in file)	20.00 20.00	table	added
+metabolic:DmkA	METABOLIC_hmm_db/DmkA.hmm					17|full	217:DmkA	table threshold only (no TC in file)	17.00 17.00	table	added
+metabolic:DmkB	METABOLIC_hmm_db/DmkB.hmm					25|full	223:DmkB	table threshold only (no TC in file)	25.00 25.00	table	added
+metabolic:EetA	METABOLIC_hmm_db/EetA.hmm					20|full	221:EetA	table threshold only (no TC in file)	20.00 20.00	table	added
+metabolic:EetB	METABOLIC_hmm_db/EetB.hmm					30|full	222:EetB	table threshold only (no TC in file)	30.00 30.00	table	added
+metabolic:FmnA	METABOLIC_hmm_db/FmnA.hmm					60|full	216:FmnA	table threshold only (no TC in file)	60.00 60.00	table	added
+metabolic:FmnB	METABOLIC_hmm_db/FmnB.hmm					33|full	218:FmnB	table threshold only (no TC in file)	33.00 33.00	table	added
+metabolic:FoxA	METABOLIC_hmm_db/FoxA.hmm					128|full	201:FoxA	table threshold only (no TC in file)	128.00 128.00	table	added
+metabolic:FoxB	METABOLIC_hmm_db/FoxB.hmm					66|full	202:FoxB	table threshold only (no TC in file)	66.00 66.00	table	added
+metabolic:FoxC	METABOLIC_hmm_db/FoxC.hmm					62|full	203:FoxC	table threshold only (no TC in file)	62.00 62.00	table	added
+metabolic:FoxE	METABOLIC_hmm_db/FoxE.hmm					37|full	204:FoxE	table threshold only (no TC in file)	37.00 37.00	table	added
+metabolic:FoxY	METABOLIC_hmm_db/FoxY.hmm					124|full	205:FoxY	table threshold only (no TC in file)	124.00 124.00	table	added
+metabolic:FoxZ	METABOLIC_hmm_db/FoxZ.hmm					150|full	206:FoxZ	table threshold only (no TC in file)	150.00 150.00	table	added
+metabolic:MtoA	METABOLIC_hmm_db/MtoA.hmm					140|full	207:MtoA	table threshold only (no TC in file)	140.00 140.00	table	added
+metabolic:MtrA	METABOLIC_hmm_db/MtrA.hmm					140|full	209:MtrA	table threshold only (no TC in file)	140.00 140.00	table	added
+metabolic:MtrB_TIGR03509	METABOLIC_hmm_db/MtrB_TIGR03509.hmm					240.05|full	210:MtrB_TIGR03509	table threshold only (no TC in file)	240.05 240.05	table	added
+metabolic:MtrC_TIGR03507	METABOLIC_hmm_db/MtrC_TIGR03507.hmm					209.3|full	211:MtrC_TIGR03507	table threshold only (no TC in file)	209.30 209.30	table	added
+metabolic:Ndh2	METABOLIC_hmm_db/Ndh2.hmm					40|full	220:Ndh2	table threshold only (no TC in file)	40.00 40.00	table	added
+metabolic:OmcF	METABOLIC_hmm_db/OmcF.hmm					83.7|full	213:OmcF	table threshold only (no TC in file)	83.70 83.70	table	added
+metabolic:OmcS	METABOLIC_hmm_db/OmcS.hmm					78.2|full	214:OmcS	table threshold only (no TC in file)	78.20 78.20	table	added
+metabolic:OmcZ	METABOLIC_hmm_db/OmcZ.hmm					76.9|full	215:OmcZ	table threshold only (no TC in file)	76.90 76.90	table	added
+metabolic:PplA	METABOLIC_hmm_db/PplA.hmm					32|full	219:PplA	table threshold only (no TC in file)	32.00 32.00	table	added
+metabolic:acetate_citrate_lyase_aclA	METABOLIC_hmm_db/acetate_citrate_lyase_aclA.hmm				215.00 215.00	215|full	080:aclA	table threshold only (no TC in file)	215.00 215.00	file NC + table	added
+metabolic:acetate_citrate_lyase_aclB	METABOLIC_hmm_db/acetate_citrate_lyase_aclB.hmm				177.00 177.00	177|full	081:aclB	table threshold only (no TC in file)	177.00 177.00	file NC + table	added
+metabolic:aioA	METABOLIC_hmm_db/aioA.hmm					800|full	190:aioA	table threshold only (no TC in file)	800.00 800.00	table	added
+metabolic:arrA	METABOLIC_hmm_db/arrA.hmm					175|full	186:arrA	table threshold only (no TC in file)	175.00 175.00	table	added
+metabolic:arsC_glut	METABOLIC_hmm_db/arsC_glut.hmm					80|full	187:arsC (grx)	table threshold only (no TC in file)	80.00 80.00	table	added
+metabolic:arsC_thio	METABOLIC_hmm_db/arsC_thio.hmm					172|full	188:arsC (trx)	table threshold only (no TC in file)	172.00 172.00	table	added
+metabolic:arsM	METABOLIC_hmm_db/arsM.hmm					200|full	191:arsM	table threshold only (no TC in file)	200.00 200.00	table	added
+metabolic:arxA	METABOLIC_hmm_db/arxA.hmm					600|full	189:arxA	table threshold only (no TC in file)	600.00 600.00	table	added
+metabolic:fe	METABOLIC_hmm_db/fe.hmm					621|full	140:fe	table threshold only (no TC in file)	621.00 621.00	table	added
+metabolic:fefe-group-a13	METABOLIC_hmm_db/fefe-group-a13.hmm					733.8|full	133:fefe-group-a13	table threshold only (no TC in file)	733.80 733.80	table	added
+metabolic:fefe-group-a2	METABOLIC_hmm_db/fefe-group-a2.hmm					815.2|full	134:fefe-group-a2	table threshold only (no TC in file)	815.20 815.20	table	added
+metabolic:fefe-group-a4	METABOLIC_hmm_db/fefe-group-a4.hmm					599.05|full	135:fefe-group-a4	table threshold only (no TC in file)	599.05 599.05	table	added
+metabolic:fefe-group-b	METABOLIC_hmm_db/fefe-group-b.hmm					440.3|full	136:fefe-group-b	table threshold only (no TC in file)	440.30 440.30	table	added
+metabolic:fefe-group-c1	METABOLIC_hmm_db/fefe-group-c1.hmm					398.25|full	137:fefe-group-c1	table threshold only (no TC in file)	398.25 398.25	table	added
+metabolic:fefe-group-c2	METABOLIC_hmm_db/fefe-group-c2.hmm					483.75|full	138:fefe-group-c2	table threshold only (no TC in file)	483.75 483.75	table	added
+metabolic:fefe-group-c3	METABOLIC_hmm_db/fefe-group-c3.hmm					427.05|full	139:fefe-group-c3	table threshold only (no TC in file)	427.05 427.05	table	added
+metabolic:hydrazine_oxidase_hzoA	METABOLIC_hmm_db/hydrazine_oxidase_hzoA.hmm				325.00 325.00	325|full	112:hzoA	table threshold only (no TC in file)	325.00 325.00	file NC + table	added
+metabolic:hydrazine_synthase_hzsA	METABOLIC_hmm_db/hydrazine_synthase_hzsA.hmm				466.00 466.00	466|full	113:hzsA	table threshold only (no TC in file)	466.00 466.00	file NC + table	added
+metabolic:methanol_dehydrogenase_pqq_xoxF_mxaF	METABOLIC_hmm_db/methanol_dehydrogenase_pqq_xoxF_mxaF.hmm				400.00 400.00	400|full	045:mxaF	table threshold only (no TC in file)	400.00 400.00	file NC + table	added
+metabolic:nife-group-1	METABOLIC_hmm_db/nife-group-1.hmm					447.25|full	141:nife-group-1	table threshold only (no TC in file)	447.25 447.25	table	added
+metabolic:nife-group-2ade	METABOLIC_hmm_db/nife-group-2ade.hmm					611.8|full	142:nife-group-2ade	table threshold only (no TC in file)	611.80 611.80	table	added
+metabolic:nife-group-2bc	METABOLIC_hmm_db/nife-group-2bc.hmm					600.3|full	143:nife-group-2bc	table threshold only (no TC in file)	600.30 600.30	table	added
+metabolic:nife-group-3abd	METABOLIC_hmm_db/nife-group-3abd.hmm					520.25|full	144:nife-group-3abd	table threshold only (no TC in file)	520.25 520.25	table	added
+metabolic:nife-group-3c	METABOLIC_hmm_db/nife-group-3c.hmm					620.65|full	145:nife-group-3c	table threshold only (no TC in file)	620.65 620.65	table	added
+metabolic:nife-group-4a-g	METABOLIC_hmm_db/nife-group-4a-g.hmm					458|full	146:nife-group-4a-g	table threshold only (no TC in file)	458.00 458.00	table	added
+metabolic:nife-group-4hi	METABOLIC_hmm_db/nife-group-4hi.hmm					447.8|full	147:nife-group-4hi	table threshold only (no TC in file)	447.80 447.80	table	added
+metabolic:nitric_oxide_reductase_norB	METABOLIC_hmm_db/nitric_oxide_reductase_norB.hmm				79.00 79.00	79|full	108:norB	table threshold only (no TC in file)	79.00 79.00	file NC + table	added
+metabolic:nitric_oxide_reductase_norC	METABOLIC_hmm_db/nitric_oxide_reductase_norC.hmm				50.00 50.00	50|full	109:norC	table threshold only (no TC in file)	50.00 50.00	file NC + table	added
+metabolic:nitrite_oxidoreductase_nxrA	METABOLIC_hmm_db/nitrite_oxidoreductase_nxrA.hmm				370.00 370.00	370|full	094:nxrA	table threshold only (no TC in file)	370.00 370.00	file NC + table	added
+metabolic:nitrite_oxidoreductase_nxrB	METABOLIC_hmm_db/nitrite_oxidoreductase_nxrB.hmm				252.00 252.00	252|full	095:nxrB	table threshold only (no TC in file)	252.00 252.00	file NC + table	added
+metabolic:nitrite_reductase_nirS	METABOLIC_hmm_db/nitrite_reductase_nirS.hmm				200.00 200.00	200|full	106:nirS	table threshold only (no TC in file)	200.00 200.00	file NC + table	added
+metabolic:rubisco_form_I	METABOLIC_hmm_db/rubisco_form_I.hmm				500.00 500.00	500|full	070:Form I	table threshold only (no TC in file)	500.00 500.00	file NC + table	added
+metabolic:rubisco_form_II	METABOLIC_hmm_db/rubisco_form_II.hmm				500.00 500.00	500|full	071:Form II	table threshold only (no TC in file)	500.00 500.00	file NC + table	added
+metabolic:sulfide_quinone_oxidoreductase_sqr	METABOLIC_hmm_db/sulfide_quinone_oxidoreductase_sqr.hmm				300.00 300.00	300|full;300|full	115:sqr;238:sqr	table threshold only (no TC in file)	300.00 300.00	file NC + table	added
+metabolic:sulfocyanin	METABOLIC_hmm_db/sulfocyanin.hmm					45.4|full	208:sulfocyanin	table threshold only (no TC in file)	45.40 45.40	table	added
+metabolic:thiosulfate_reductase_phsA	METABOLIC_hmm_db/thiosulfate_reductase_phsA.hmm				323.00 323.00	323|full;323|full	132:phsA;273:phsA	table threshold only (no TC in file)	323.00 323.00	file NC + table	added

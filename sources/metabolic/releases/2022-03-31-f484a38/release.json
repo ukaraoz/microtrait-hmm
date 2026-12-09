@@ -1,0 +1,53 @@
+{
+  "release": "2022-03-31-f484a38",
+  "imported_at": "2026-12-09T19:52:41+00:00",
+  "source": {
+    "repo": "AnantharamanLab/METABOLIC",
+    "commit": "f484a3890058bef44807b68ead9565015b4101c8",
+    "commit_date": "2022-03-31T00:14:55Z",
+    "hmm_db": {
+      "url": "https://raw.githubusercontent.com/AnantharamanLab/METABOLIC/f484a3890058bef44807b68ead9565015b4101c8/METABOLIC_hmm_db.tgz",
+      "size": 22110746,
+      "sha256": "f570ffecff65adca69a991e41a5e7b4e20c8147007d597e12c855175eb2542ca"
+    },
+    "template": {
+      "url": "https://raw.githubusercontent.com/AnantharamanLab/METABOLIC/f484a3890058bef44807b68ead9565015b4101c8/METABOLIC_template_and_database.tgz",
+      "file": "METABOLIC_template_and_database/hmm_table_template.txt",
+      "sha256": "9fe306def081b94285dc0a7ef5b76146c12c5ef656d28e0bbfe03bd9d9525e2c"
+    }
+  },
+  "hmmconvert": "HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "n_in_archive": 195,
+  "n_by_origin": {
+    "metabolic": 92,
+    "tigr": 72,
+    "pfam": 13,
+    "ko": 6,
+    "check": 12
+  },
+  "kos_in_package": [
+    "K07235",
+    "K07236",
+    "K07237",
+    "K10944",
+    "K10945",
+    "K10946"
+  ],
+  "originals_comparison": {
+    "different version": 5,
+    "METABOLIC rebuild from Pfam full alignment": 8,
+    "identical": 70,
+    "same model, cutoffs edited by METABOLIC": 2
+  },
+  "cutoffs_summary": {
+    "not in table, threshold in file NC": 3,
+    "table has conflicting thresholds": 1,
+    "table threshold = file TC": 17,
+    "table threshold only (no TC in file)": 71
+  },
+  "naming": "metabolic:<file stem>; TIGRFAM/Pfam come from sources/tigrfam and sources/pfam",
+  "output": {
+    "path": "data/2022-03-31-f484a38/metabolic.hmm.gz",
+    "sha256": "38450b37a7115cda921a1d1301b09ddf0efd873533d307fd1cab23cba8591fde"
+  }
+}
