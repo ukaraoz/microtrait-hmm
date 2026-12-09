@@ -72,8 +72,7 @@ def hv(text, key):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--input", default=DEFAULT_INPUT, help="all_additional_hmms_v<N>.hmm (default: the Perlmutter path)")
-    ap.add_argument("--origin", help="where the input lives, recorded in provenance (default: perlmutter:<default path> "
-                                     "when --input is a copy, else the input path)")
+    ap.add_argument("--origin", help="where the input lives, recorded in provenance (default: perlmutter:<default path>)")
     ap.add_argument("--models", default=os.path.join(HERE, "models.txt"), help="names to import, one per line")
     ap.add_argument("--data-dir", default=os.path.join(HERE, "data"), help="HMM output (git-ignored)")
     ap.add_argument("--per-model", action="store_true", help="also write one .hmm file per model")
@@ -83,7 +82,7 @@ def main():
     inp = os.path.abspath(a.input)
     if not os.path.exists(inp):
         sys.exit(f"input not found: {inp} (give --input)")
-    origin = a.origin or (inp if inp == DEFAULT_INPUT else f"perlmutter:{DEFAULT_INPUT}")
+    origin = a.origin or f"perlmutter:{DEFAULT_INPUT}"   # same label whether run there or on a copy
     m = re.search(r"_v(\d+)\.hmm$", inp)
     if not m:
         sys.exit("input name must end in _v<N>.hmm")
