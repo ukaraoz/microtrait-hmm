@@ -1,2 +1,3 @@
 # downloads and generated HMMs (GB-sized); provenance is in versions.tsv and releases/
 data/
+logs/
