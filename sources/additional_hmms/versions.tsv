@@ -1,0 +1,2 @@
+release	imported_at	origin	input_size	input_mtime	input_sha256	models_in_input	n_models	hmmconvert_version	output_sha256
+v5-4b4aebd	2026-12-09T21:52:22+00:00	perlmutter:/global/homes/u/ukaraoz/m4915/ref_data/additional_hmms/all_additional_hmms_v5.hmm	123385193	2026-12-03T05:52:20+00:00	4b4aebd1b2624f78132812035dc96c76030e7b4b5fbafa6f612bb320ac0b9025	519	5	HMMER 3.4 (Aug 2023); http://hmmer.org/	1ce3ed4c999bef6d7c7f0ccf4072b771fd8abfaba43e489578dbd24388f14053

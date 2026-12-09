@@ -1,0 +1,19 @@
+{
+  "release": "v5-4b4aebd",
+  "imported_at": "2026-12-09T21:52:22+00:00",
+  "source": {
+    "origin": "perlmutter:/global/homes/u/ukaraoz/m4915/ref_data/additional_hmms/all_additional_hmms_v5.hmm",
+    "size": 123385193,
+    "mtime": "2026-12-03T05:52:20+00:00",
+    "sha256": "4b4aebd1b2624f78132812035dc96c76030e7b4b5fbafa6f612bb320ac0b9025",
+    "models_in_input": 519
+  },
+  "selection": "models.txt",
+  "hmmconvert": "HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "n_models": 5,
+  "naming": "additional:<original NAME>",
+  "output": {
+    "path": "data/v5-4b4aebd/additional.hmm.gz",
+    "sha256": "1ce3ed4c999bef6d7c7f0ccf4072b771fd8abfaba43e489578dbd24388f14053"
+  }
+}

@@ -1,0 +1,10 @@
+name	source_file	original_name	original_format	description	length	nseq	GA	TC	NC	md5_original	md5_model
+rubisco-genomics:I	hmms/I.hmm	I_all.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form I large subunit (RbcL)	469	719				27243a2edb246b7bfcb1ac690bd94b0e	ca936931e0862e8b10fa2c3a392edaa5
+rubisco-genomics:II_II	hmms/II_II.hmm	II_II.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form II	459	338				a26757020487190c0e8a5fb18527c5fa	d958a30de097190ac3b04560e7753735
+rubisco-genomics:II_III_II_III	hmms/II_III_II_III.hmm	II_III_II_III.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form II/III	476	93				4dc915fea32e1be9148fcce640214456	d63d9804ce0e64152804fc6aed5bdbde
+rubisco-genomics:III_A	hmms/III_A.hmm	III_A.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form III-A	400	53				06b3d8929226de58b9a431eb0fe68b3b	8398d97f9d437d491884824c79de5d67
+rubisco-genomics:III_B	hmms/III_B.hmm	III_B.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form III-B	430	417				f85da4743e0cf892d03d4f0a88d7a4b6	a590c086d6374e21423f665feef4cc93
+rubisco-genomics:III_C	hmms/III_C.hmm	III_C.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form III-C	410	52				5fd7dcd2343f82b1ebae68e063fc6790	2897e085a46a414de3d9aafcf4b9ede5
+rubisco-genomics:III_Like	hmms/III_Like.hmm	III_Like.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form III-like	458	67				fd9e2c6944bb6df14b32591d4cc86211	103234d4e0a1fc52fa2b54b0b6131957
+rubisco-genomics:III_Transaldolase	hmms/III_Transaldolase.hmm	III_Transaldolase.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco form III-transaldolase	422	4				87390781f12d2c6c3498db18867e4bd4	63e61c793d162f04e2f8534dfe130051
+rubisco-genomics:IV	hmms/IV.hmm	IV_all.90.trimmed	HMMER3/f [3.3.2 | Nov 2020]	Rubisco-like protein (form IV)	401	1477				6803bbc37e900a689ed103778c0fd0e2	a8ef2ccc8701ab00487a5e84f61a7b54

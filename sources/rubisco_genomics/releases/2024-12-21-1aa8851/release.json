@@ -1,0 +1,36 @@
+{
+  "release": "2024-12-21-1aa8851",
+  "imported_at": "2026-12-09T21:36:35+00:00",
+  "source": {
+    "repo": "alexanderjaffe/rubisco-genomics",
+    "commit": "1aa885123a2ef70f3d154c82df384d700fd03805",
+    "commit_date": "2024-12-21T23:20:47Z",
+    "url": "https://raw.githubusercontent.com/alexanderjaffe/rubisco-genomics/1aa885123a2ef70f3d154c82df384d700fd03805/hmms",
+    "license": "MIT",
+    "citation": "Jaffe AL et al. Abundant and metabolically flexible bacterial lineages underlie a vast potential for rubisco-mediated carbon fixation in the dark ocean (2025)",
+    "files": {
+      "hmms/I.hmm": "27243a2edb246b7bfcb1ac690bd94b0e",
+      "hmms/II_II.hmm": "a26757020487190c0e8a5fb18527c5fa",
+      "hmms/II_III_II_III.hmm": "4dc915fea32e1be9148fcce640214456",
+      "hmms/III_A.hmm": "06b3d8929226de58b9a431eb0fe68b3b",
+      "hmms/III_B.hmm": "f85da4743e0cf892d03d4f0a88d7a4b6",
+      "hmms/III_C.hmm": "5fd7dcd2343f82b1ebae68e063fc6790",
+      "hmms/III_Like.hmm": "fd9e2c6944bb6df14b32591d4cc86211",
+      "hmms/III_Transaldolase.hmm": "87390781f12d2c6c3498db18867e4bd4",
+      "hmms/IV.hmm": "6803bbc37e900a689ed103778c0fd0e2"
+    }
+  },
+  "combined_file": {
+    "file": "hmms/rubisco_all_profiles.hmm",
+    "same_as_per_form_files": true
+  },
+  "hmmconvert": "HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "n_models": 9,
+  "cutoffs": "none in the profiles; per-form thresholds used in the paper are not published",
+  "classification_rule": "hmmsearch with all nine profiles; per protein keep the best-scoring profile with >50% profile coverage (domtblout); form = that profile. The paper then applied per-form score thresholds (rubisco_thresholds.tsv, not published) and graftM placement with manual curation.",
+  "naming": "rubisco-genomics:<file stem>",
+  "output": {
+    "path": "data/2024-12-21-1aa8851/rubisco.hmm.gz",
+    "sha256": "916d649e4b867b4ac6546b9212f0b69b296da840ab51dcea02650ca04d4c1a46"
+  }
+}

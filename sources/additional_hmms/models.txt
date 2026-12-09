@@ -1,0 +1,6 @@
+# custom models not covered by any other source (checked against all_additional_hmms v4/v5)
+coxL_v2
+mxaF_v2
+PQQ_ADH_v2
+xoxF_v2
+4hbl_arch
