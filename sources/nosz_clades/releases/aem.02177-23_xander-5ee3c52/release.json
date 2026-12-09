@@ -1,0 +1,57 @@
+{
+  "release": "aem.02177-23_xander-5ee3c52",
+  "imported_at": "2026-12-09T22:29:27+00:00",
+  "sources": {
+    "models": {
+      "paper": "Schacksen P, Nielsen JL (2024) Appl Environ Microbiol, doi:10.1128/aem.02177-23",
+      "pmc": "PMC11409646",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11409646/supplementaryFiles",
+      "file": "aem.02177-23-s0001.txt",
+      "sha256": "d8e2461d82324efea89cb278ff124ac06582dc89f14203898c966efb83731808",
+      "origin": "FunGene (RDP, Michigan State University)"
+    },
+    "seeds": {
+      "repo": "rdpstaff/Xander_assembler",
+      "commit": "5ee3c528a8577dc2c2793de3986b0523f89c6083",
+      "commit_date": "2015-04-02T00:30:24Z",
+      "files": [
+        "gene_resource/nosZ/originaldata/nosZ.seeds",
+        "gene_resource/nosZ/originaldata/nosZ.aln",
+        "gene_resource/nosZ/originaldata/nosZ.hmm",
+        "gene_resource/nosZ_a2/originaldata/nosZ_a2.seeds",
+        "gene_resource/nosZ_a2/originaldata/nosZ_a2.aln",
+        "gene_resource/nosZ_a2/originaldata/nosZ_a2.hmm"
+      ]
+    },
+    "seeds_crosscheck": {
+      "url": "https://zenodo.org/api/records/18662693/files/nosZ.seeds/content",
+      "doi": "10.5281/zenodo.18662693",
+      "sha256": "ca0c9924a384713a2e0f7d0e83922ab1909bc3afc3678f2b2c74b52f9c04d03f"
+    }
+  },
+  "clades": {
+    "I": "typical NosZ (mostly Tat; nosR)",
+    "II": "atypical NosZ (Sec; nosB)"
+  },
+  "cutoffs": "none in the models and none given by the paper; not added",
+  "checks": {
+    "nosZ": {
+      "xander_model": "nosZ.hmm",
+      "max_param_diff": 0.0,
+      "n_seeds": 18
+    },
+    "nosZ_atypical_2": {
+      "xander_model": "nosZ_a2.hmm",
+      "max_param_diff": 1.0000000000509601e-05,
+      "n_seeds": 28
+    },
+    "zenodo_nosZ_seeds_same_as_xander": true
+  },
+  "hmmconvert": "HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "n_models": 3,
+  "naming": "nosz-clades:<original NAME>",
+  "output": {
+    "path": "data/aem.02177-23_xander-5ee3c52/nosz_clades.hmm.gz",
+    "sha256": "0cd7135bd48c8a10a898b68805cda406c5a2c6f90b3b63933cd382047d4372f0"
+  }
+}

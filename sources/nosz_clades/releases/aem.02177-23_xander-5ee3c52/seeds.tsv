@@ -1,0 +1,47 @@
+model	accession	organism	description	length	md5_sequence	header
+nosz-clades:nosZ	37537992		37537992	639	52827d9fad359cb8a15e24f4f5850fba	37537992
+nosz-clades:nosZ	4545090		4545090	613	ac213706b61c184b3d010bacaf29b254	4545090
+nosz-clades:nosZ	45855		45855	634	75e20dbb3a46f9abf83721b526f10708	45855
+nosz-clades:nosZ	128515		128515	638	95687ebc9c0fa1f01daf85bfe0157ee2	128515
+nosz-clades:nosZ	21623498		21623498	633	9445e0337e1ab35d9f96f5bf54759a75	21623498
+nosz-clades:nosZ	15598588		15598588	636	a6ce4b522df60b40a13d259fd0137b13	15598588
+nosz-clades:nosZ	2833444		2833444	652	f087b0a905ad861d5989c79a6990c863	2833444
+nosz-clades:nosZ	37538302		37538302	642	dda591874175a72b463c2e49c79177c8	37538302
+nosz-clades:nosZ	5453191		5453191	586	734f9a893a2bf2ade46dcfd2bd6840c1	5453191
+nosz-clades:nosZ	27375426		27375426	650	b7b92e6a1fad04f853975aec4f8a413c	27375426
+nosz-clades:nosZ	2582647		2582647	650	f4e18af3090010b3803e2d1f535d81e5	2582647
+nosz-clades:nosZ	39648981		39648981	645	941663cabacfec0be5d8f4db14f60bd1	39648981
+nosz-clades:nosZ	16263096		16263096	639	dab01afbb1b1fdede23f911cbedaaadb	16263096
+nosz-clades:nosZ	23463618		23463618	639	e5b28313b17a7059e5113f9c062a4cb1	23463618
+nosz-clades:nosZ	37537970		37537970	639	5e1daab78ad32e08a75c22ff6f3b3895	37537970
+nosz-clades:nosZ	17549587		17549587	646	292069c6706f353ae71903ad0647d687	17549587
+nosz-clades:nosZ	37537969		37537969	646	292069c6706f353ae71903ad0647d687	37537969
+nosz-clades:nosZ	38637913		38637913	643	5f3ddaccd8eacdab4da8cdce33b3b6dd	38637913
+nosz-clades:nosZ_atypical_2	YP_002491966.1	Anaeromyxobacter dehalogenans 2CP-1	nitrous-oxide reductase	620	dfbe7f8757d98abf4072ad609056c51a	gi|220916662|ref|YP_002491966.1|  nitrous-oxide reductase [Anaeromyxobacter dehalogenans 2CP-1]
+nosz-clades:nosZ_atypical_2	YP_002133821.1	Anaeromyxobacter sp. K	nitrous-oxide reductase	620	85842ffa8386bc6c2a28bade1de9f3b9	gi|197121870|ref|YP_002133821.1|  nitrous-oxide reductase [Anaeromyxobacter sp. K]
+nosz-clades:nosZ_atypical_2	YP_465609.1	Anaeromyxobacter dehalogenans 2CP-C	nitrous-oxide reductase	620	66721745ee9239ebb3cc183f7892ef48	gi|86158824|ref|YP_465609.1|  nitrous-oxide reductase [Anaeromyxobacter dehalogenans 2CP-C]
+nosz-clades:nosZ_atypical_2	YP_001377446.1	Anaeromyxobacter sp. Fw109-5	nitrous-oxide reductase	647	9f64afc1a22dc0a6ea12786bea23443e	gi|153003121|ref|YP_001377446.1|  nitrous-oxide reductase [Anaeromyxobacter sp. Fw109-5]
+nosz-clades:nosZ_atypical_2	YP_001818687.1	Opitutus terrae PB90-1	nitrous-oxide reductase	648	bb80dfd674d4c0445a3235811e170b73	gi|182413621|ref|YP_001818687.1|  nitrous-oxide reductase [Opitutus terrae PB90-1]
+nosz-clades:nosZ_atypical_2	YP_444454.1	Salinibacter ruber DSM 13855	nitrous oxide reductase	629	e93ac1d016391f50998188c26ea4e0d1	gi|83816541|ref|YP_444454.1|  nitrous oxide reductase [Salinibacter ruber DSM 13855]
+nosz-clades:nosZ_atypical_2	YP_003570257.1	Salinibacter ruber M8	nitrous-oxide reductase	694	cf97903ea209ec673c5babbe8bf39a86	gi|294506199|ref|YP_003570257.1|  nitrous-oxide reductase [Salinibacter ruber M8]
+nosz-clades:nosZ_atypical_2	YP_004054794.1	Marivirga tractuosa DSM 4126	nitrous oxide reductase apoprotein	675	8ea9dab99b98be211b800a64e36922a7	gi|313676798|ref|YP_004054794.1|  nitrous oxide reductase apoprotein [Marivirga tractuosa DSM 4126]
+nosz-clades:nosZ_atypical_2	YP_004165926.1	Cellulophaga algicola DSM 14237	nitrous oxide reductase apoprotein	667	16fe2d38f5d5677039d25e9b30d50e3d	gi|319954659|ref|YP_004165926.1|  nitrous oxide reductase apoprotein [Cellulophaga algicola DSM 14237]
+nosz-clades:nosZ_atypical_2	YP_003194100.1	Robiginitalea biformata HTCC2501	nitrous oxide reductase	652	921e789f47dd9949c00cdc964a94d894	gi|260061020|ref|YP_003194100.1|  nitrous oxide reductase [Robiginitalea biformata HTCC2501]
+nosz-clades:nosZ_atypical_2	YP_861452.1	Gramella forsetii KT0803	nitrous-oxide reductase	654	f8431e212c3d28549826a1621399fa8d	gi|120435766|ref|YP_861452.1|  nitrous-oxide reductase [Gramella forsetii KT0803]
+nosz-clades:nosZ_atypical_2	YP_002760897.1	Gemmatimonas aurantiaca T-27	putative nitrous oxide reductase	704	1784effd6afd0e26e44a27c069fde31a	gi|226226791|ref|YP_002760897.1|  putative nitrous oxide reductase [Gemmatimonas aurantiaca T-27]
+nosz-clades:nosZ_atypical_2	YP_001961495.1	Leptospira biflexa serovar Patoc strain 'Patoc 1 (Ames)'	nitrous-oxide reductase	639	6ea5e524850097544f0d375f76d828d4	gi|189909940|ref|YP_001961495.1|  nitrous-oxide reductase [Leptospira biflexa serovar Patoc strain 'Patoc 1 (Ames)']
+nosz-clades:nosZ_atypical_2	YP_005845828.1	Ignavibacterium album JCM 16511	nitrous oxide reductase protein NosZ	648	a3e9cc6d87bc8e85a3361005c247cad5	gi|385809432|ref|YP_005845828.1|  nitrous oxide reductase protein NosZ [Ignavibacterium album JCM 16511]
+nosz-clades:nosZ_atypical_2	YP_005510867.1	Hydrogenobacter thermophilus TK-6	nitrous-oxide reductase	658	ab419e70bc01a414e6344562363e3063	gi|384128254|ref|YP_005510867.1|  nitrous-oxide reductase [Hydrogenobacter thermophilus TK-6]
+nosz-clades:nosZ_atypical_2	YP_003431831.1	Hydrogenobacter thermophilus TK-6	nitrous oxide reductase	658	ab419e70bc01a414e6344562363e3063	gi|288817484|ref|YP_003431831.1|  nitrous oxide reductase [Hydrogenobacter thermophilus TK-6]
+nosz-clades:nosZ_atypical_2	YP_002731030.1	Persephonella marina EX-H1	nitrous-oxide reductase	649	d405814ea8164f4f5614429a2a2f7298	gi|225850796|ref|YP_002731030.1|  nitrous-oxide reductase [Persephonella marina EX-H1]
+nosz-clades:nosZ_atypical_2	YP_003085120.1	Dyadobacter fermentans DSM 18053	nitrous-oxide reductase	658	f9d62ea094f2162f13bc61874e619019	gi|255034499|ref|YP_003085120.1|  nitrous-oxide reductase [Dyadobacter fermentans DSM 18053]
+nosz-clades:nosZ_atypical_2	YP_004450185.1	Haliscomenobacter hydrossis DSM 1100	nitrous-oxide reductase	662	bcfdd13fb8cb794b6823aa1e2009a0fb	gi|332667397|ref|YP_004450185.1|  nitrous-oxide reductase [Haliscomenobacter hydrossis DSM 1100]
+nosz-clades:nosZ_atypical_2	YP_004275998.1	Pedobacter saltans DSM 12145	nitrous oxide reductase apoprotein	655	edc7a9f3b007b741d88009986a772f10	gi|325106344|ref|YP_004275998.1|  nitrous oxide reductase apoprotein [Pedobacter saltans DSM 12145]
+nosz-clades:nosZ_atypical_2	YP_003096606.1	Flavobacteriaceae bacterium 3519-10	Nitrous-oxide reductase	666	f1b953504ed505cf65816a32eb00ec36	gi|255536235|ref|YP_003096606.1|  Nitrous-oxide reductase [Flavobacteriaceae bacterium 3519-10]
+nosz-clades:nosZ_atypical_2	YP_005395383.1	Riemerella anatipestifer ATCC 11845 = DSM 15868	nitrous oxide reductase apoprotein	668	106a28ee70ff2b3d9680241a1eb0e5ed	gi|383486471|ref|YP_005395383.1|  nitrous oxide reductase apoprotein [Riemerella anatipestifer ATCC 11845 = DSM 15868]
+nosz-clades:nosZ_atypical_2	YP_006428461.1	Desulfitobacterium dehalogenans ATCC 51507	nitrous oxide reductase	631	5081ecb2ed5cbfbeb90a17f8e69478a9	gi|392391859|ref|YP_006428461.1|  nitrous oxide reductase [Desulfitobacterium dehalogenans ATCC 51507]
+nosz-clades:nosZ_atypical_2	YP_007219123.1	Desulfitobacterium dichloroeliminans LMG P-21439	nitrous oxide reductase	636	057ce9e698243040ee37091a6bcc86b9	gi|431792218|ref|YP_007219123.1|  nitrous oxide reductase [Desulfitobacterium dichloroeliminans LMG P-21439]
+nosz-clades:nosZ_atypical_2	YP_002456713.1	Desulfitobacterium hafniense DCB-2	nitrous-oxide reductase	632	48e2a18a0f3e2a3171a453008db5ca85	gi|219666278|ref|YP_002456713.1|  nitrous-oxide reductase [Desulfitobacterium hafniense DCB-2]
+nosz-clades:nosZ_atypical_2	YP_004545079.1	Desulfotomaculum ruminis DSM 2154	nitrous-oxide reductase	634	1a3881c0734ca16e8552b3645b429855	gi|334340099|ref|YP_004545079.1|  nitrous-oxide reductase [Desulfotomaculum ruminis DSM 2154]
+nosz-clades:nosZ_atypical_2	YP_006623178.1	Desulfosporosinus meridiei DSM 13257	nitrous oxide reductase	627	d23bc90e8303fc6bccbc262bf49a8266	gi|402573835|ref|YP_006623178.1|  nitrous oxide reductase [Desulfosporosinus meridiei DSM 13257]
+nosz-clades:nosZ_atypical_2	YP_001125843.1	Geobacillus thermodenitrificans NG80-2	nitrous oxide reductase	622	1e868afe96d871a236d23378c075ecf0	gi|138895390|ref|YP_001125843.1|  nitrous oxide reductase [Geobacillus thermodenitrificans NG80-2]
