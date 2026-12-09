@@ -1,1 +1,2 @@
 microtrait.hmm.gz filter=lfs diff=lfs merge=lfs -text
+consolidated/*.hmmdb.gz filter=lfs diff=lfs merge=lfs -text
