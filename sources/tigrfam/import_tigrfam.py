@@ -20,11 +20,16 @@ Output
 Each model: NAME TIGR:<acc>, ACC TIGR:<acc>; DESC, GA/TC/NC and the model are kept as
 hmmconvert writes them. Requires Python 3, curl and HMMER (hmmconvert, hmmpress).
 """
-import argparse, csv, datetime, glob, gzip, hashlib, json, os, re, subprocess, sys, tempfile
+import argparse, csv, datetime, glob, gzip, hashlib, io, json, os, re, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://ftp.ncbi.nlm.nih.gov/hmm/TIGRFAMs"
 
+
+
+def gz_text(path, compresslevel=9):
+    """Text gzip writer with a fixed header (mtime 0), so the same content gives the same bytes and sha256."""
+    return io.TextIOWrapper(gzip.GzipFile(path, "wb", compresslevel=compresslevel, mtime=0), encoding="utf-8")
 
 def log(m):
     print(f"[import_tigrfam] {m}", file=sys.stderr, flush=True)
@@ -152,7 +157,7 @@ def main():
                          md5_model_body=hashlib.md5(body.encode()).hexdigest()))
 
     db = os.path.join(cache, "tigrfam.hmm.gz")
-    with gzip.open(db + ".part", "wt") as f:
+    with gz_text(db + ".part") as f:
         f.writelines(t for _, t in out)
     os.replace(db + ".part", db)
     if a.per_model:

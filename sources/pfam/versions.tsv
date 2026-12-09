@@ -1,2 +1,2 @@
 release	release_date	imported_at	source	selection	n_models	hmmconvert_version	output_sha256
-39.0	2026-10-01T00:00:00Z	2026-12-09T19:45:32+00:00	https://www.ebi.ac.uk/interpro/api	file:../metabolic/releases/2022-03-31-f484a38/pfam_accessions.txt	13	HMMER 3.4 (Aug 2023); http://hmmer.org/	97435d169db7cdc910e0a356e9fcca5217eede1e68dbe610926ca0f3f2bbb5ce
+39.0	2026-10-01T00:00:00Z	2026-12-09T21:32:08+00:00	https://www.ebi.ac.uk/interpro/api	file:../metabolic/releases/2022-03-31-f484a38/pfam_accessions.txt	13	HMMER 3.4 (Aug 2023); http://hmmer.org/	e593bcf1e44ff175d12f0df9543de3914bf89249a3c004e3df7615f1fffa5a86

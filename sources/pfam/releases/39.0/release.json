@@ -1,7 +1,7 @@
 {
   "release": "39.0",
   "release_date": "2026-10-01T00:00:00Z",
-  "imported_at": "2026-12-09T19:45:32+00:00",
+  "imported_at": "2026-12-09T21:32:08+00:00",
   "source": {
     "api": "https://www.ebi.ac.uk/interpro/api",
     "interpro_version": "111.0"
@@ -12,6 +12,6 @@
   "naming": "NAME PFAM:<PFnnnnn>, ACC PFAM:<PFnnnnn.version>",
   "output": {
     "path": "data/39.0/pfam.hmm.gz",
-    "sha256": "97435d169db7cdc910e0a356e9fcca5217eede1e68dbe610926ca0f3f2bbb5ce"
+    "sha256": "e593bcf1e44ff175d12f0df9543de3914bf89249a3c004e3df7615f1fffa5a86"
   }
 }

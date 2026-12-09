@@ -1,6 +1,6 @@
 {
   "release": "2022-03-31-f484a38",
-  "imported_at": "2026-12-09T21:21:30+00:00",
+  "imported_at": "2026-12-09T21:32:20+00:00",
   "source": {
     "repo": "AnantharamanLab/METABOLIC",
     "commit": "f484a3890058bef44807b68ead9565015b4101c8",
@@ -57,6 +57,6 @@
   "naming": "metabolic:<file stem>; TIGRFAM/Pfam come from sources/tigrfam and sources/pfam",
   "output": {
     "path": "data/2022-03-31-f484a38/metabolic.hmm.gz",
-    "sha256": "97451213f3ddd42ebc545391948452758d00922d46c09be67c611567b4d11601"
+    "sha256": "ac31659f734c6a2a29536aaa422f5199c611816bbcff7228a1637a4d92eea382"
   }
 }

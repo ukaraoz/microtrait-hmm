@@ -48,7 +48,7 @@ Output
 
 Requires Python 3 (standard library), curl and HMMER (hmmconvert, hmmpress).
 """
-import argparse, collections, csv, datetime, glob, gzip, hashlib, json, os, re, subprocess, sys, tarfile, tempfile
+import argparse, collections, csv, datetime, glob, gzip, hashlib, io, json, os, re, subprocess, sys, tarfile, tempfile
 
 REPO = "AnantharamanLab/METABOLIC"
 HMM_TGZ = "METABOLIC_hmm_db.tgz"
@@ -63,6 +63,11 @@ VERSIONS_COLS = ["release", "imported_at", "commit", "commit_date", "url", "size
                  "n_in_archive", "n_metabolic", "n_tigr", "n_pfam", "n_ko_copies", "n_check",
                  "hmmconvert_version", "output_sha256"]
 
+
+
+def gz_text(path, compresslevel=9):
+    """Text gzip writer with a fixed header (mtime 0), so the same content gives the same bytes and sha256."""
+    return io.TextIOWrapper(gzip.GzipFile(path, "wb", compresslevel=compresslevel, mtime=0), encoding="utf-8")
 
 def log(msg):
     print(f"[import_metabolic] {msg}", file=sys.stderr, flush=True)
@@ -283,7 +288,7 @@ def main():
         w = csv.DictWriter(f, list(cmp_rows[0]), delimiter="\t", lineterminator="\n")
         w.writeheader()
         w.writerows(cmp_rows)
-    with gzip.open(os.path.join(cache, "metabolic_tigr_pfam_as_shipped.hmm.gz"), "wt") as f:
+    with gz_text(os.path.join(cache, "metabolic_tigr_pfam_as_shipped.hmm.gz")) as f:
         f.writelines(shipped)
 
     # 4. METABOLIC's own models
@@ -389,7 +394,7 @@ def main():
 
     out_db = os.path.join(cache, "metabolic.hmm.gz")
     text = "".join(t for _, t in own)
-    with gzip.open(out_db + ".part", "wt") as f:
+    with gz_text(out_db + ".part") as f:
         f.write(text)
     os.replace(out_db + ".part", out_db)
     if a.per_model:

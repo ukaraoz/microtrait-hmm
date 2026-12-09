@@ -1,6 +1,6 @@
 {
   "release": "15.0",
-  "imported_at": "2026-12-09T19:45:31+00:00",
+  "imported_at": "2026-12-09T21:32:07+00:00",
   "source": {
     "url": "https://ftp.ncbi.nlm.nih.gov/hmm/TIGRFAMs/release_15.0/TIGRFAMs_15.0_HMM.LIB.gz",
     "last_modified": "Tue, 19 Jun 2018 19:43:08 GMT",
@@ -15,6 +15,6 @@
   "naming": "NAME/ACC TIGR:<accession>",
   "output": {
     "path": "data/15.0/tigrfam.hmm.gz",
-    "sha256": "3cd65b793039382f007737b54ebdedb8fa08d657f191186bbf03edd642373ddf"
+    "sha256": "61983bd5b9d084a4dbe50ee81e398327ea8e0513de3591bf162d1a6a0006349b"
   }
 }

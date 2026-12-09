@@ -22,11 +22,16 @@ Output
 Each model: NAME PFAM:<PFnnnnn>, ACC PFAM:<PFnnnnn.version>; DESC, GA/TC/NC and the model are
 kept as hmmconvert writes them. Requires Python 3, curl and HMMER (hmmconvert, hmmpress).
 """
-import argparse, csv, datetime, glob, gzip, hashlib, json, os, re, subprocess, sys, tempfile
+import argparse, csv, datetime, glob, gzip, hashlib, io, json, os, re, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 API = "https://www.ebi.ac.uk/interpro/api"
 
+
+
+def gz_text(path, compresslevel=9):
+    """Text gzip writer with a fixed header (mtime 0), so the same content gives the same bytes and sha256."""
+    return io.TextIOWrapper(gzip.GzipFile(path, "wb", compresslevel=compresslevel, mtime=0), encoding="utf-8")
 
 def log(m):
     print(f"[import_pfam] {m}", file=sys.stderr, flush=True)
@@ -132,7 +137,7 @@ def main():
                          md5_model_body=hashlib.md5(body.encode()).hexdigest()))
 
     db = os.path.join(cache, "pfam.hmm.gz")
-    with gzip.open(db + ".part", "wt") as f:
+    with gz_text(db + ".part") as f:
         f.writelines(t for _, t in out)
     os.replace(db + ".part", db)
     if a.per_model:

@@ -48,6 +48,11 @@ VERSIONS_COLS = ["release", "release_kind", "imported_at", "profiles_url", "prof
                  "hmmer_formats", "output_sha256"]
 
 
+
+def gz_text(path, compresslevel=9):
+    """Text gzip writer with a fixed header (mtime 0), so the same content gives the same bytes and sha256."""
+    return io.TextIOWrapper(gzip.GzipFile(path, "wb", compresslevel=compresslevel, mtime=0), encoding="utf-8")
+
 def log(msg):
     print(f"[import_kofam] {msg}", file=sys.stderr, flush=True)
 
@@ -212,7 +217,7 @@ def main():
         os.makedirs(per_dir, exist_ok=True)
     seen, rows, formats = set(), [], set()
     tmp_db = out_db + ".part"
-    with tarfile.open(paths["profiles.tar.gz"], "r|gz") as tar, gzip.open(tmp_db, "wt", compresslevel=6) as db:
+    with tarfile.open(paths["profiles.tar.gz"], "r|gz") as tar, gz_text(tmp_db, compresslevel=6) as db:
         for m in tar:
             if not (m.isfile() and m.name.endswith(".hmm")):
                 continue
