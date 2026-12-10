@@ -1,6 +1,6 @@
 {
   "release": "2019-s41564-019-0449-y",
-  "imported_at": "2026-12-10T00:29:30+00:00",
+  "imported_at": "2026-12-10T00:44:59+00:00",
   "paper": {
     "doi": "10.1038/s41564-019-0449-y",
     "citation": "Diamond S et al. (2019) Nat Microbiol 4:1356-1367",
@@ -52,18 +52,32 @@
         "threshold": 187.87,
         "model_cksum": "1766080455",
         "assemblies": {
+          "GCF_000429785.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/429/785/GCF_000429785.1_ASM42978v1/GCF_000429785.1_ASM42978v1_protein.faa.gz",
           "GCF_000708615.2": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/708/615/GCF_000708615.2_Chryseo_hispalense_genome/GCF_000708615.2_Chryseo_hispalense_genome_protein.faa.gz",
           "GCF_000520995.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/520/995/GCF_000520995.1_of_Aquimarina_macrocephali/GCF_000520995.1_of_Aquimarina_macrocephali_protein.faa.gz",
+          "GCF_000518385.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/518/385/GCF_000518385.1_ASM51838v1/GCF_000518385.1_ASM51838v1_protein.faa.gz",
           "GCF_000195145.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/195/145/GCF_000195145.1_Bp22_1.0/GCF_000195145.1_Bp22_1.0_protein.faa.gz",
+          "GCF_000621025.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/621/025/GCF_000621025.1_ASM62102v1/GCF_000621025.1_ASM62102v1_protein.faa.gz",
+          "GCF_000745955.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/745/955/GCF_000745955.1_ASM74595v1/GCF_000745955.1_ASM74595v1_protein.faa.gz",
           "GCF_000518665.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/518/665/GCF_000518665.1_ASM51866v1/GCF_000518665.1_ASM51866v1_protein.faa.gz",
+          "GCF_000526635.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/526/635/GCF_000526635.1_ASM52663v1/GCF_000526635.1_ASM52663v1_protein.faa.gz",
           "GCF_000472925.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/925/GCF_000472925.1_ASM47292v1/GCF_000472925.1_ASM47292v1_protein.faa.gz",
+          "GCF_000426245.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/426/245/GCF_000426245.1_ASM42624v1/GCF_000426245.1_ASM42624v1_protein.faa.gz",
           "GCF_000404045.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/404/045/GCF_000404045.1_ASM40404v1/GCF_000404045.1_ASM40404v1_protein.faa.gz",
           "GCF_000333595.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/333/595/GCF_000333595.1_ASM33359v1/GCF_000333595.1_ASM33359v1_protein.faa.gz",
           "GCF_000209635.2": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/635/GCF_000209635.2_ASM20963v2/GCF_000209635.2_ASM20963v2_protein.faa.gz",
           "GCF_000517225.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/517/225/GCF_000517225.1_X02736v1/GCF_000517225.1_X02736v1_protein.faa.gz",
           "GCF_000472865.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/865/GCF_000472865.1_ASM47286v1/GCF_000472865.1_ASM47286v1_protein.faa.gz",
+          "GCF_000472385.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/385/GCF_000472385.1_ASM47238v1/GCF_000472385.1_ASM47238v1_protein.faa.gz",
+          "GCF_000473125.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/473/125/GCF_000473125.1_ASM47312v1/GCF_000473125.1_ASM47312v1_protein.faa.gz",
+          "GCF_000472745.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/745/GCF_000472745.1_ASM47274v1/GCF_000472745.1_ASM47274v1_protein.faa.gz",
           "GCF_000472945.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/945/GCF_000472945.1_ASM47294v1/GCF_000472945.1_ASM47294v1_protein.faa.gz",
-          "GCF_000617845.2": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/617/845/GCF_000617845.2_ASM61784v2/GCF_000617845.2_ASM61784v2_protein.faa.gz"
+          "GCF_000617845.2": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/617/845/GCF_000617845.2_ASM61784v2/GCF_000617845.2_ASM61784v2_protein.faa.gz",
+          "GCF_000379585.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/379/585/GCF_000379585.1_ASM37958v1/GCF_000379585.1_ASM37958v1_protein.faa.gz",
+          "GCF_000472725.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/725/GCF_000472725.1_ASM47272v1/GCF_000472725.1_ASM47272v1_protein.faa.gz",
+          "GCF_000374205.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/374/205/GCF_000374205.1_ASM37420v1/GCF_000374205.1_ASM37420v1_protein.faa.gz",
+          "GCF_000473025.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/473/025/GCF_000473025.1_ASM47302v1/GCF_000473025.1_ASM47302v1_protein.faa.gz",
+          "GCF_000515415.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/515/415/GCF_000515415.1_ASM51541v1/GCF_000515415.1_ASM51541v1_protein.faa.gz"
         }
       },
       "clades": {
@@ -84,16 +98,18 @@
       "n_soil": 155,
       "n_fragment": 3,
       "n_reference": 267,
-      "n_resolved": 245,
+      "n_resolved": 259,
       "status": {
         "ok": 233,
         "CDS found but no protein": 1,
-        "unresolved": 21,
-        "inferred": 12
+        "unresolved": 4,
+        "inferred": 26,
+        "same-strain step failed": 2,
+        "no K00368 hit >= 187.87 in GCF_000519185.1": 1
       },
       "refs": {
         "path": "data/2019-s41564-019-0449-y/refs/nirK.faa",
-        "sha256": "ff70be4654f5df4a7a24fe7aa284bfdc34a362bc44ceafc80e8719a185c01a6c"
+        "sha256": "a473762c3b48d814fc5c4945d05052fcc741bc3152d42100d06d50fcbff30d24"
       }
     }
   },
