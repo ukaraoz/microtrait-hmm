@@ -1,0 +1,103 @@
+{
+  "release": "2019-s41564-019-0449-y",
+  "imported_at": "2026-12-10T00:29:30+00:00",
+  "paper": {
+    "doi": "10.1038/s41564-019-0449-y",
+    "citation": "Diamond S et al. (2019) Nat Microbiol 4:1356-1367",
+    "license": "CC-BY 4.0"
+  },
+  "trees": {
+    "pqq": {
+      "dataset": 12,
+      "file": "41564_2019_449_MOESM15_ESM.txt",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41564-019-0449-y/MediaObjects/41564_2019_449_MOESM15_ESM.txt",
+      "sha256": "ef5f01728cb3e0be50ebf5b753fee749092870cdea9c449e2cab9821ee3a0de2",
+      "n_tips": 2218,
+      "n_soil": 1980,
+      "n_fragment": 0,
+      "n_reference": 238,
+      "n_resolved": 238,
+      "status": {
+        "ok": 217,
+        "translated ORF": 20,
+        "ok in original INSDC record HE956757.1": 1
+      },
+      "refs": {
+        "path": "data/2019-s41564-019-0449-y/refs/pqq.faa",
+        "sha256": "37b61b881abc531a56d05cd53e230cad791344e5986038ee2734585f49d68211"
+      }
+    },
+    "coxL": {
+      "dataset": 13,
+      "file": "41564_2019_449_MOESM16_ESM.txt",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41564-019-0449-y/MediaObjects/41564_2019_449_MOESM16_ESM.txt",
+      "sha256": "df4778e89bb27070d063ad585a043186408d6e38795b00087be7f9e83ed1ff54",
+      "n_tips": 1944,
+      "n_soil": 1889,
+      "n_fragment": 0,
+      "n_reference": 55,
+      "n_resolved": 55,
+      "status": {
+        "ok": 55
+      },
+      "refs": {
+        "path": "data/2019-s41564-019-0449-y/refs/coxL.faa",
+        "sha256": "cdbc6b0ffd1d2138978b0756d30568ca973a693e3f877b4a4ab2fa6f491cb1e2"
+      }
+    },
+    "nirK": {
+      "same_strain": {
+        "model": "K00368",
+        "kofam_release": "current-2026-11-30",
+        "threshold": 187.87,
+        "model_cksum": "1766080455",
+        "assemblies": {
+          "GCF_000708615.2": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/708/615/GCF_000708615.2_Chryseo_hispalense_genome/GCF_000708615.2_Chryseo_hispalense_genome_protein.faa.gz",
+          "GCF_000520995.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/520/995/GCF_000520995.1_of_Aquimarina_macrocephali/GCF_000520995.1_of_Aquimarina_macrocephali_protein.faa.gz",
+          "GCF_000195145.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/195/145/GCF_000195145.1_Bp22_1.0/GCF_000195145.1_Bp22_1.0_protein.faa.gz",
+          "GCF_000518665.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/518/665/GCF_000518665.1_ASM51866v1/GCF_000518665.1_ASM51866v1_protein.faa.gz",
+          "GCF_000472925.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/925/GCF_000472925.1_ASM47292v1/GCF_000472925.1_ASM47292v1_protein.faa.gz",
+          "GCF_000404045.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/404/045/GCF_000404045.1_ASM40404v1/GCF_000404045.1_ASM40404v1_protein.faa.gz",
+          "GCF_000333595.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/333/595/GCF_000333595.1_ASM33359v1/GCF_000333595.1_ASM33359v1_protein.faa.gz",
+          "GCF_000209635.2": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/635/GCF_000209635.2_ASM20963v2/GCF_000209635.2_ASM20963v2_protein.faa.gz",
+          "GCF_000517225.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/517/225/GCF_000517225.1_X02736v1/GCF_000517225.1_X02736v1_protein.faa.gz",
+          "GCF_000472865.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/865/GCF_000472865.1_ASM47286v1/GCF_000472865.1_ASM47286v1_protein.faa.gz",
+          "GCF_000472945.1": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/472/945/GCF_000472945.1_ASM47294v1/GCF_000472945.1_ASM47294v1_protein.faa.gz",
+          "GCF_000617845.2": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/617/845/GCF_000617845.2_ASM61784v2/GCF_000617845.2_ASM61784v2_protein.faa.gz"
+        }
+      },
+      "clades": {
+        "source": "Decleyre et al. 2016, doi:10.1186/s12864-016-2465-0, Europe PMC PMC4770552 supplementary 12864_2016_2465_MOESM1_ESM.eps",
+        "sha256": "21341c4653395948ebc556f1228ae33720a1146130d6c6a831debe9d08bd80c5",
+        "split_y": 845.5,
+        "figure_rows": 267,
+        "reference_tips": {
+          "cladeII": 171,
+          "cladeI": 96
+        }
+      },
+      "dataset": 14,
+      "file": "41564_2019_449_MOESM17_ESM.txt",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41564-019-0449-y/MediaObjects/41564_2019_449_MOESM17_ESM.txt",
+      "sha256": "ae5b48256c73b22f4e8ccaa2296a81a71ab29feba0a43e7339ec158ca80020b0",
+      "n_tips": 425,
+      "n_soil": 155,
+      "n_fragment": 3,
+      "n_reference": 267,
+      "n_resolved": 245,
+      "status": {
+        "ok": 233,
+        "CDS found but no protein": 1,
+        "unresolved": 21,
+        "inferred": 12
+      },
+      "refs": {
+        "path": "data/2019-s41564-019-0449-y/refs/nirK.faa",
+        "sha256": "ff70be4654f5df4a7a24fe7aa284bfdc34a362bc44ceafc80e8719a185c01a6c"
+      }
+    }
+  },
+  "soil_tip_pattern": "^\\d{2}_\\d{4}_\\d{2}_\\d{2}cm_",
+  "img": null,
+  "note": "sequences are fetched from NCBI/RCSB (and IMG genes from the JGI Data Portal, see img_genes.py) at import time; protein ids and md5s are in tips.tsv"
+}

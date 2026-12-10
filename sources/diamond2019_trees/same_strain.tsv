@@ -1,0 +1,30 @@
+gene_oid	locus_tag	tip_organism	assembly	ncbi_organism	note
+2586917275	AT45DRAFT_00183	Chryseobacterium hispalense DSM 25574	GCF_000708615.2	Chryseobacterium hispalense DSM 25574	
+2586768141	Z054DRAFT_04432	Aquimarina macrocephali JAMB N27	GCF_000520995.1	Aquimarina macrocephali JAMB N27	
+2584083005	X02736DRAFT_01612	Achromobacter xylosoxidans X02736	GCF_000517225.1	Achromobacter xylosoxidans X02736	
+2547980185	BP22DRAFT_05225	Burkholderia pseudomallei Bp22	GCF_000195145.1	Burkholderia pseudomallei Bp22	
+2553281353	F505DRAFT_05267	Azospirillum brasilense FP2	GCF_000404045.1	Azospirillum brasilense FP2	
+2553479426	I71DRAFT_04672	Azospirillum sp B506	GCF_000333595.1	Azospirillum sp. B506	
+2563039969	BS2DRAFT_02828	Brucella suis bv 1 S2	GCF_000209635.2	Brucella suis bv. 1 str. S2	NCBI name differs; JGI draft assembly (latest version)
+2581470421	BDOA9DRAFT_02419	Bradyrhizobium sp DOA9	GCF_000617845.2	Bradyrhizobium sp. DOA9	
+2513718569	YUUDRAFT_04089	Bradyrhizobium sp EC33	GCF_000472925.1	Bradyrhizobium sp. Ec3.3	NCBI/JGI strain name Ec3.3
+2513671643	YY7DRAFT_00942	Bradyrhizobium elkanii WSM2783	GCF_000472865.1	Bradyrhizobium elkanii WSM2783	
+2513701823	YUQDRAFT_02730	Bradyrhizobium japonicum USDA 135	GCF_000472945.1	Bradyrhizobium japonicum USDA 135	
+2540901119	L879DRAFT_03456	Balneimonas flocculans ATCC BAA	GCF_000518665.1	Microvirga flocculans ATCC BAA-817	Balneimonas renamed Microvirga; tip strain truncated (ATCC BAA-817)
+2526008642	G482DRAFT_1278	Chitinibacter tainanensis DSM 15459	GCF_000429785.1	Chitinibacter tainanensis DSM 15459	contig KE386951.1 from Decleyre et al. figure
+2588208667	EW78DRAFT_0948	Chryseobacterium sp YR477	GCF_000799375.1	Chryseobacterium sp. YR477	assembly accession in Decleyre et al. figure
+2588212807	EW77DRAFT_0494	Chryseobacterium sp YR485	GCF_000799335.1	Chryseobacterium sp. YR485	assembly accession in Decleyre et al. figure
+2546926820	N537DRAFT_03043	Alcanivorax sp 43B GOM 46m	GCF_000518385.1	Alcanivorax sp. 43B_GOM-46m	contig JADM01000011.1 from Decleyre et al. figure
+2516023336	A3CWDRAFT_06691	Burkholderia nodosa DSM 21604	GCF_000519185.1	Paraburkholderia nodosa DSM 21604	contig JAFA01000033.1 from Decleyre et al. figure
+2557464545	Q335DRAFT_1209	Brackiella oedipodis DSM 13743	GCF_000621025.1	Brackiella oedipodis DSM 13743	contig JHZJ01000009.1 from Decleyre et al. figure
+2571091744	Q338DRAFT_00687	Alysiella crassa DSM 2578	GCF_000745955.1	Alysiella crassa DSM 2578	contig JQKH01000009.1 from Decleyre et al. figure
+2508665394	AmiJ41DRAFT_00033730	Aminobacter sp J41	GCF_000526635.1	Aminobacter sp. J41	contig JAGL01000032.1 from Decleyre et al. figure
+2524471456	K288DRAFT_07932	Bradyrhizobium sp Ai1a 2	GCF_000426245.1	Bradyrhizobium sp. Ai1a-2	contig AUEZ01000124.1 from Decleyre et al. figure
+2509147905	BraARR65DRAFT_00016080	Bradyrhizobium sp ARR65	GCF_000472385.1	Bradyrhizobium sp. ARR65	contig AWZU01000005.1 from Decleyre et al. figure
+2516912162	BrageDRAFT_6418	Bradyrhizobium genosp SA 4 CB756	GCF_000473125.1	Bradyrhizobium genosp. SA-4 str. CB756	contig KI421499.1 from Decleyre et al. figure
+2513938056	A3AODRAFT_00485	Bradyrhizobium japonicum USDA 38	GCF_000472745.1	Bradyrhizobium japonicum USDA 38	contig AXAG01000001.1 from Decleyre et al. figure
+2514013933	A3ASDRAFT_04615	Bradyrhizobium japonicum WSM2793	GCF_000379585.1	Bradyrhizobium sp. WSM2793	contig KB902776.1 from Decleyre et al. figure
+2513875000	A3AQDRAFT_02753	Bradyrhizobium japonicum USDA 4	GCF_000472725.1	Bradyrhizobium ottawense USDA 4	contig AXAF01000007.1 from Decleyre et al. figure
+2517101156	B370DRAFT_00752	Bradyrhizobium japonicum USDA 124	GCF_000374205.1	Bradyrhizobium japonicum USDA 124	contig KB893805.1 from Decleyre et al. figure
+2513648490	YUEDRAFT_03335	Bradyrhizobium japonicum USDA 122	GCF_000473025.1	Bradyrhizobium diazoefficiens	contig AXAX01000005.1 from Decleyre et al. figure
+2507511405	Bra1417DRAFT_7094	Bradyrhizobium sp WSM1417	GCF_000515415.1	Bradyrhizobium sp. WSM1417	contig KI911783.1 from Decleyre et al. figure

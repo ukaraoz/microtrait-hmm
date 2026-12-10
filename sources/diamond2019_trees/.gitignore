@@ -1,0 +1,3 @@
+# downloads, reference FASTA, same-strain proteomes; provenance is in versions.tsv and releases/
+data/
+__pycache__/
